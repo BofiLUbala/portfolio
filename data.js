@@ -7,7 +7,7 @@ window.PORTFOLIO = {
   profile: {
     name: "Gauthier Bendedji Bofi",
     role: "AI Engineer and Full-Stack Developer",
-    intro: "I build AI features, computer vision systems and the web and mobile apps around them. Based in Kinshasa, founder of BTMi AI.",
+    intro: "I build AI features, computer vision systems and the web and mobile apps around them. Founder of BTMi AI.",
     photo: "photo.jpg",
     email: "bofigauthier3@gmail.com",
     github: "https://github.com/BofiLUbala",

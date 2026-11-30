@@ -57,12 +57,12 @@
   $("photo").alt = profile.name;
   $("facts").append(...profile.facts.map((f) => el("li", f)));
   $("contacts").append(
-    link("Email me", "mailto:" + profile.email, "button"),
+    link("Email me", "https://mail.google.com/mail/?view=cm&to=" + profile.email, "button"),
     link("GitHub", profile.github, "button ghost"),
     link("LinkedIn", profile.linkedin, "button ghost"),
   );
   $("footer-contacts").append(
-    link(profile.email, "mailto:" + profile.email, "button"),
+    link(profile.email, "https://mail.google.com/mail/?view=cm&to=" + profile.email, "button"),
     link("GitHub", profile.github, "button ghost"),
     link("LinkedIn", profile.linkedin, "button ghost"),
   );

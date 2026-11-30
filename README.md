@@ -1,6 +1,6 @@
 # Gauthier Bofi — Portfolio
 
-Personal portfolio of **Gauthier Bendedji Bofi**, AI engineer and full-stack developer based in Kinshasa (DR Congo): computer vision, LLM/RAG, robotics (ROS, PySimVerse), data engineering and web/mobile apps.
+Personal portfolio of **Gauthier Bendedji Bofi**, AI engineer and full-stack developer: computer vision, LLM/RAG, robotics (ROS, PySimVerse), data engineering and web/mobile apps.
 
 Every project is shown as a live three.js scene: its story plays on the screen of a 3D device, in three steps you can click.
 
