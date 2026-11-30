@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <title>Gauthier Bofi | AI Engineer</title>
+  <meta name="description" content="Portfolio of Gauthier Bofi, AI engineer and full-stack developer in Kinshasa.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <meta property="og:title" content="Gauthier Bofi | AI Engineer">
+  <meta property="og:description" content="AI engineer and full-stack developer in Kinshasa: computer vision, LLM/RAG, robotics and web.">
+  <meta property="og:image" content="photo.jpg">
+  <link rel="icon" href="photo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="brand" href="#top">Gauthier Bofi</a>
+    <div class="links">
+      <a href="#story">My story</a>
+      <a href="#projects">Projects</a>
+      <a href="#practice">Training</a>
+      <a href="#skills">Skills</a>
+      <a href="#events" id="events-link">Events</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <header class="hero wrap" id="top">
+    <div class="intro-block">
+      <div class="me">
+        <img id="photo" width="112" height="112" src="photo.jpg" alt="">
+        <p>Writing code in Kinshasa</p>
+      </div>
+      <h1 id="name"></h1>
+      <p id="role" class="role"></p>
+      <p id="intro" class="lead"></p>
+      <div id="contacts" class="contacts"></div>
+      <ul id="facts" class="tags"></ul>
+    </div>
+    <div class="stage"><canvas id="hero-canvas" role="img" aria-label="3D inspection drone scanning the ground"></canvas></div>
+  </header>
+  <main id="main" class="wrap">
+    <section id="story">
+      <h2>How I got here</h2>
+      <ol class="chapters">
+        <li><span>2013 - 2018, Kinshasa</span><h3>Radio navigation</h3><p>I trained as a civil aviation technician: radio signals and aircraft electronics.</p></li>
+        <li><span>2021 - 2025, Ahmedabad</span><h3>Computer engineering</h3><p>I studied at Gujarat Technological University and built an AI surveillance drone.</p></li>
+        <li><span>2025 - 2026</span><h3>AI in real teams</h3><p>I worked with Sparks to Ideas, SynkrAI and FlyRank on AI systems and automation.</p></li>
+        <li><span>Today, Kinshasa</span><h3>Building at home</h3><p>I run BTMi AI and work as an IT engineer for the Presidential Task Force.</p></li>
+      </ol>
+    </section>
+    <section id="projects">
+      <h2>Featured projects</h2>
+      <p class="note">Each little scene is an imagined situation that shows what the project is for. <span id="project-count"></span> featured projects.</p>
+      <div id="projects-list" class="grid"></div>
+    </section>
+    <section id="practice">
+      <h2>Practising and learning</h2>
+      <p class="note"><span id="practice-count"></span> hands-on projects completed during guided training. The scenes are imagined examples.</p>
+      <div id="practice-list" class="grid"></div>
+    </section>
+    <section id="skills"><h2>What I can do</h2><div id="skills-list" class="grid"></div></section>
+    <section id="events"><h2>Events</h2><ol id="events-list" class="timeline"></ol></section>
+    <section id="experience"><h2>Experience and education</h2><ol id="experience-list" class="timeline"></ol></section>
+    <section id="contact">
+      <h2>Tell me about your idea</h2>
+      <p class="note">Write to me in English or French.</p>
+      <div id="footer-contacts" class="contacts"></div>
+    </section>
+  </main>
+  <button id="motion" type="button" hidden>Pause animation</button>
+  <script src="data.js"></script>
+  <script src="art.js"></script>
+  <script src="scenes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
